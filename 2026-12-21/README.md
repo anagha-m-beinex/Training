@@ -1,38 +1,44 @@
-# API Practice
+# API Practice and Weather Data Analyzer
 
-Simple REST API examples in Python, using the `requests` library and [DummyJSON](https://dummyjson.com).
+## 1. API Practice (`API_Practice.ipynb`)
 
-## Topics covered
+Simple REST API examples using the `requests` library and [DummyJSON](https://dummyjson.com):
 
-- REST APIs and HTTP methods: GET, POST, PUT, DELETE
-- HTTP headers: Accept, Content-Type, Authorization (Bearer token)
-- Query parameters and status codes
-- API integration and JSON parsing, including nested JSON
+- HTTP methods: GET, POST, PUT, DELETE
+- Headers, query parameters and status codes
+- JSON parsing and handling
 - Exception handling
 - Environment variables and API key management
-- Logging
-- Code organization using a reusable function
+- Logging and code organization
+
+## 2. Weather Data Analyzer (`Weather_Data_Analyzer.ipynb`)
+
+Analyzes today's hourly temperature forecast using the [Open-Meteo API](https://open-meteo.com).
+
+1. Accepts a city name as input.
+2. Converts the city name into coordinates (geocoding).
+3. Retrieves the hourly temperature forecast.
+4. Loads the data into a Pandas DataFrame.
+5. Calculates the minimum, maximum and average temperatures.
+6. Plots the temperature trend.
+7. Exports the data to `weather_data.csv`.
 
 ## Setup
 
 1. Install the dependencies:
 
    ```bash
-   pip install requests python-dotenv
+   pip install requests pandas matplotlib python-dotenv
    ```
 
-2. Create a `.env` file beside the notebook (dummy value, for practice only),Copy `.env.example` to `.env` and configure the environment
-   variables. The sample API key is for practice only.:
+2. For the API practice notebook, copy `.env.example` to `.env`. A placeholder value is enough.
 
-   ```
-   API_KEY=sample_api_key
-   ```
-
-3. Open `API_Practice.ipynb` and run the cells in order.
+3. Open a notebook and run the cells in order.
 
 ## Notes
 
 - An internet connection is required.
+- Open-Meteo needs no API key for this non-commercial use.
 - DummyJSON's POST, PUT and DELETE are simulated, so no data is changed on the server.
 - The login example uses DummyJSON's public demo account.
 - The 403 and 500 status codes are simulated using [httpbin](https://httpbin.org).
