@@ -32,3 +32,21 @@
 - `02_create_table.sql` – Table creation, sample data insertion and verification.
 
 Successfully configured the database environment and verified the connection and sample data using DBeaver.
+
+## Afternoon Session – SQL Basics
+
+### Concepts Learned
+
+- **CREATE TABLE:** Makes a new table with its columns and data types.
+- **INSERT:** Adds new records to a table.
+- **SELECT:** Reads data from a table.
+- **UPDATE:** Changes existing records. Use `WHERE`, or every row changes.
+- **DELETE:** Removes records. Use `WHERE`, or every row is removed.
+- **WHERE:** Filters rows by a condition. Conditions can be combined with `AND`, `OR` and `NOT`.
+- **ORDER BY:** Sorts results in ascending (`ASC`) or descending (`DESC`) order.
+- **DISTINCT:** Removes duplicate values from the results.
+- **LIMIT:** Restricts the number of rows returned.
+
+### Practical Implementation
+
+- `03_sql_fundamentals.sql` – Querying, filtering, sorting, updating and deleting records.
