@@ -59,6 +59,28 @@ Subqueries can be used with operators such as IN, =, > and <.
 
 Examples include identifying employees earning above the average salary, finding the highest-paid employee and retrieving employees belonging to a specific department.
 
+## 6. Understanding the Dataset
+
+This is sample data about a company: its employees, departments, salaries and job titles. It has 300,024 employee records and 9 departments.
+
+| Table | In simple words | Main columns |
+|---|---|---|
+| employee | Who the person is | id, birth_date, first_name, last_name, gender, hire_date |
+| department | List of departments | id, dept_name |
+| department_employee | Who works or worked in which department | employee_id, department_id, from_date, to_date |
+| department_manager | Who manages or managed each department | employee_id, department_id, from_date, to_date |
+| salary | What each person was paid, and when | employee_id, amount, from_date, to_date |
+| title | Each person's job titles over time | employee_id, title, from_date, to_date |
+
+## 7. Employee Data Analysis
+
+- **Schema:** the tables are inside the `employees` schema, so I wrote names like `employees.employee`.
+- **History tables:** salary and department tables keep old records too. `to_date = '9999-01-01'` picks the current ones. Without this filter, old salaries and departments get mixed in.
+- **Chaining joins:** `employee` has no department column, so I went through `department_employee` to reach `department`.
+- **DISTINCT ON:** a PostgreSQL feature that keeps the first row of each group. `ORDER BY` decides which row is first.
+- **WHERE and HAVING:** `WHERE` picked current records before grouping, and `HAVING` filtered the department counts after grouping.
+- **Subquery with the same filter:** the average in Task 6 also uses only current salaries, so both sides compare the same kind of data.
+
 ## Summary
 
-Practised aggregate functions, grouped data analysis, relational constraints, SQL joins and basic subqueries. These concepts are essential for retrieving, combining and analysing data from relational databases.
+I learned how to use aggregate functions, GROUP BY and HAVING, primary and foreign keys, SQL joins and subqueries. I applied them to the Employees sample database, where I learned what its tables hold, joined them to get department and salary details, and filtered for current records.
