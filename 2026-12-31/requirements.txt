@@ -1,0 +1,7 @@
+groq
+streamlit>=1.69
+python-dotenv
+pydantic
+requests
+pypdf
+ipykernel

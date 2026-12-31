@@ -1,0 +1,6 @@
+Green Park Library Rules
+Opening hours: Monday to Saturday, 9 AM to 7 PM. Closed on Sunday.
+A member can borrow 3 books at a time for 14 days.
+Late fee: Rs 5 per book per day.
+Lost books must be replaced or paid for.
+Silence must be kept in the reading room.
